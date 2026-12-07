@@ -1,0 +1,42 @@
+{
+    "books": [
+        {
+            "id": "B-JP0ZO",
+            "title": "Game of thrones",
+            "author": "George R. R. Martin",
+            "total_copies": 30,
+            "available_copies": 30,
+            "added_on": "2025-10-13 20:42:49"
+        },
+        {
+            "id": "B-ZU33N",
+            "title": "The Alchemist",
+            "author": "Paulo Coelho",
+            "total_copies": 25,
+            "available_copies": 25,
+            "added_on": "2025-10-13 20:43:26"
+        },
+        {
+            "id": "B-YYBAA",
+            "title": "Ikigai: The Japanese Secret to a Long and Happy Life",
+            "author": "Francesc Miralles and Hector Garcia",
+            "total_copies": 10,
+            "available_copies": 10,
+            "added_on": "2026-11-23 20:56:51"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-CFNR2",
+            "name": "Ram Shrestha",
+            "email": "ram@gmail.com",
+            "borrowed": []
+        },
+        {
+            "id": "M-TIKWR",
+            "name": "Shyam Shrestha",
+            "email": "shyam@gmail.com",
+            "borrowed": []
+        }
+    ]
+}
